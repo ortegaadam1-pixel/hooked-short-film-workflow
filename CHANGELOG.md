@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.5.0 | Character, payoff and export review | 2026-12-31
+
+- Integrated genre-sensitive emotional direction, viewer versus character knowledge and a worked vertical film exercise.
+- Added a repository entry point, mode-specific review passes and 27 questions mapped to the existing production record.
+- Added optional local FFmpeg inspection and regression checks. Kept the strict duration ceiling, VideoExpress path, conditional Santa guide, independent review boundaries and two-shot test.
+- Existing projects retain their approvals. Use the new review fields for the next revision without recreating accepted footage.
+
 ## 2.4.1 conditional Santa generation module — 2026-11-22
 
 - Added SANTA_PRODUCTION.md, active only for Santa Claus reference-image and video generation/correction; unrelated films retain the general workflow.

@@ -1,6 +1,10 @@
-# v2.3 workflow — smooth-editing revision
+# Hooked v2.5.0 review notes
 
-Status: **CURRENT DOCUMENTED WORKFLOW**, 2026-10-24. v2.3 is available on main and the previous review branch. The completed Christmas film stays unchanged. No new film generated for this revision; creative improvements require future playback evidence.
+This version adds [a short-form writing exercise](STORY_ROOM.md), integrates the selected treatment into the existing film record and adds [mode-aware screening](SCREENING.md). Run `python -m unittest -v` for local regression checks. The fixture tests cover duration boundaries, late audio, rotation, sound requirements, incomplete intervals and a synthetic video decode. These tests do not establish audience response or screen a production film. The photo booth exercise remains a paper example.
+
+## Historical v2.3 smooth-editing revision
+
+Status: **Historical release**, 2026-10-24. v2.3 is available on main and the previous review branch. The completed Christmas film stays unchanged. No new film generated for this revision; creative improvements require future playback evidence.
 
 ## What v2 changes
 

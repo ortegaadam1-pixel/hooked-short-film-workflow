@@ -1,8 +1,16 @@
-# Hooked Short Film Workflow — v2.4.1
+# Hooked Short Film Workflow v2.5.0
 
 Current production instructions are on the default main branch. Start with [REVIEW.md](REVIEW.md) for revision history and evidence limits. The master instructions are [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md).
 
 The goal is original narrative films strictly under 60 seconds that earn initial attention, sustain meaningful anticipation, and resolve their promise. Genre and art style remain adaptable. v2 replaces the assumption that a hook, attractive shots, and a completed export establish a compelling film.
+
+## What changed in 2.5
+
+Use the [story workshop](STORY_ROOM.md) for a character-led short with an earned final image. The brief determines whether the film is playful, character-led or heightened. Keep narration, dialogue, sound-led visual storytelling and complete silence available. [Screen the exact export](SCREENING.md) using the existing film record. An optional local inspection tool checks runtime, orientation, audio presence, decoding and review coverage. GitHub checks use synthetic fixtures only. Production stays in VideoExpress.
+
+## Quick start
+
+> Follow Hooked on main. Develop a short about [idea] in [style]. Choose the tone and sound approach that best serve the ending. Show me the strongest opening, the timed script and what remains untested before production.
 
 ## Development sequence
 
@@ -41,7 +49,7 @@ For Santa Claus image/video generation only, use [SANTA_PRODUCTION.md](SANTA_PRO
 - [REVIEW.md](REVIEW.md): review summary and actual paper stress-test results.
 - [CHANGELOG.md](CHANGELOG.md): version history.
 
-Status: v2.4.1 is the current documented workflow. It retains the smooth-editing standard and adds general lessons from iterative production, correction and Gemini-assisted diagnostics. Those experiences inform craft recommendations; they do not validate the whole workflow, establish audience outcomes, or prove uninterrupted audiovisual review. This is not official VideoExpress or Gemini documentation and does not guarantee virality.
+Status: v2.5.0 is the current documented workflow. It retains the smooth-editing standard and adds general lessons from iterative production, correction and Gemini-assisted diagnostics. Those experiences inform craft recommendations; they do not validate the whole workflow, establish audience outcomes, or prove uninterrupted audiovisual review. This is not official VideoExpress or Gemini documentation and does not guarantee virality.
 
 ## Film craft and independent review
 

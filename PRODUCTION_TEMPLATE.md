@@ -1,4 +1,4 @@
-# Film record — v2.4.1
+# Film record v2.5.0
 
 Version / date / scope / current step / next action:
 Original projects and exports preserved:
@@ -7,6 +7,9 @@ Authorization for storyboard credits / polished footage / publication (separate)
 ## Brief and audience hypothesis
 
 Premise / audience / genre / tone / medium / ratio / runtime ceiling:
+[Treatment](STORY_ROOM.md) / explicit direction or adaptive choice / reason:
+Opening question / decisive action / final visible answer:
+First frame, decision and reveal: what the viewer knows / what the character knows / evidence / earliest giveaway:
 Particular emotional experience / distinctive appeal:
 Possible reason to share or rewatch (hypothesis):
 Narrated / dialogue-led / visual mode and why:
@@ -107,7 +110,12 @@ Project/version/export ID/link/completed status:
 Measured duration / source / precision / under-60 result:
 Dimensions / ratio / media evidence:
 Continuous normal-speed sound-on review: COMPLETE or PENDING (who/method/exact export):
-Phone-size / muted / sampled-frame findings (separate):
+[Screening](SCREENING.md) evidence by group, with timecodes or existing record references:
+Sound-only findings / method / coverage / intentional silence reason if applicable:
+Muted retelling without captions / clean-cut equivalence / coverage:
+Combined playback coverage / phone-size findings / sampled diagnostics separately:
+Optional offline record / fingerprint / technical discrepancies:
+Retired assets / verified replacements / preserved intervals / next unresolved action:
 Creative approval / unresolved material problems:
 Delivery label: WORKING / REVIEW / APPROVED; never default to approval.
 Publication authorization and status (separate):

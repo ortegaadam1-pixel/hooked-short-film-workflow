@@ -4,6 +4,8 @@ Statuses: REVISE, PROVISIONAL, SUPPORTED, NOT APPLICABLE with reason. A paper ra
 
 ## Premise tests
 
+Apply the [story workshop](STORY_ROOM.md) to the existing comparison. Test each finalist with the last explanatory line removed on paper. Does the choice still register? Keep words that change our understanding or carry the payoff. Respect approved dialogue. For a silent design, remove the most conspicuous effect and check which action still explains the ending.
+
 1. **Obvious answer:** List at least two plausible alternatives where applicable. Why not use the door, ask for help, wait, leave, or use an established power? If an easy solution remains and no other uncertainty matters, revise the premise. Account for alternatives naturally; do not stack arbitrary barriers.
 2. **Why care:** Name a specific desire, relationship, responsibility, embarrassment, loss, or moral cost. Identify the behavior or situation establishing it. A cute design, generic sadness, or narration declaring high stakes is insufficient.
 3. **Connected hook:** Put opening question and final answer side by side. Does the hook expose or cause the main problem? Catching a gift immediately cannot sustain “will it fall?” for the remainder. If the question changes, show the causal connection.

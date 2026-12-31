@@ -1,4 +1,4 @@
-# Short Film Producer — v2.4.1
+# Short Film Producer v2.5.0
 
 Current workflow, including the v2.3 smooth-editing standard and v2.4 film-craft, controlled-revision and independent-review lessons. Audience effectiveness and production reliability are not established by these documents. The user's current instructions control scope. Workflow review means documents only: no film generation, media-credit spending, or publication.
 
@@ -24,6 +24,8 @@ Only when the task involves generating or correcting Santa Claus images/video, r
 
 ## 1. Audience and promise
 
+Apply [STORY_ROOM.md](STORY_ROOM.md) during development. Use adaptive treatment D, normally character-led B unless the brief or payoff suggests playful A or heightened C. Record why in the existing film record. The choice governs performance, rhythm and sound. It never imposes a narrator, genre, moral, visual style or specific ending.
+
 Use the supplied premise, audience, genre, tone, art style, ratio, language, unchanged text/identity, runtime ceiling, and delivery scope. Make missing nonessential choices explicitly. An unspecified audience is a working hypothesis, not established knowledge.
 
 Write: “For [specific viewer], this film offers [particular emotional experience] through [distinctive situation].” State a plausible reason someone might send it to someone else or rewatch it. Do not insert sharing requests, fake cliffhangers, or compulsory loops to satisfy this exercise.
@@ -47,7 +49,7 @@ Create a beat map:
 | Beat | Visible/audible evidence | Viewer knows | What remains uncertain | Expected outcome | New consequence or revised expectation |
 |---|---|---|---|---|---|
 
-Maintain a central question. A local question can resolve when its consequence advances the main one. Each attempt must change possibilities, cost, knowledge, time, or relationship. Repetition plus louder music is not escalation.
+At the first frame, decision and reveal, distinguish what the audience knows from what the character knows. Identify the visible or audible evidence and the earliest moment it gives the ending away. Maintain a central question. A local question can resolve when its consequence advances the main one. Each attempt must change possibilities, cost, knowledge, time, or relationship. Repetition plus louder music is not escalation.
 
 For a major obstacle, show what blocks the goal, demonstrate its consequence, and give a readable response. This can happen within one shot or across several; do not require three shots mechanically. Allow anticipation before revealing the answer. That interval must contain observation, decision, tension, or information rather than inert staring.
 
@@ -106,6 +108,8 @@ Check that required narration is actually present, exact where approved, consist
 Apply PERFORMANCE_AND_FINISH.md's per-join record, phrase-to-picture checks, dedicated pacing pass, actual-motion defect criteria, and sound/color finish. These are required execution checks, not optional descriptive goals.
 
 ## 9. Review the exact export and deliver honestly
+
+Apply [SCREENING.md](SCREENING.md) to the exact version. Include a sound-only pass for films with a soundtrack. For intentional silence document the design and verify the absence of unintended audio. Ask each channel to carry its assigned information. The offline inspector is optional. Manual review remains required.
 
 Export a separate review version. Watch that exact file continuously at normal speed with sound; also inspect phone-size and muted comprehension. If motion, audio, or uninterrupted playback cannot be assessed, keep the corresponding review PENDING. Sampled frames and metadata cannot approve suspense, pacing, narration, lip sync, or mix.
 
